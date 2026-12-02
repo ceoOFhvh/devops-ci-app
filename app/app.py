@@ -1,4 +1,4 @@
-﻿"""HTTP-приложение для проверки CI-конвейера."""
+"""HTTP-приложение для проверки CI-конвейера."""
 
 from flask import Flask, jsonify
 
@@ -25,4 +25,3 @@ def create_app():
 
 
 app = create_app()
-
