@@ -1,0 +1,14 @@
+---
+- name: Check Docker daemon
+  ansible.builtin.service_facts:
+
+- name: Ensure Docker is installed
+  ansible.builtin.package:
+    name: docker.io
+    state: present
+
+- name: Ensure Docker is running
+  ansible.builtin.service:
+    name: docker
+    state: started
+    enabled: true
