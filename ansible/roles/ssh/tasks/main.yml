@@ -1,0 +1,8 @@
+---
+- name: Create deployment marker
+  ansible.builtin.file:
+    path: /etc/devops-ci-deploy
+    state: touch
+    mode: '0644'
+    modification_time: preserve
+    access_time: preserve
