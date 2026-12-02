@@ -1,4 +1,4 @@
-﻿"""HTTP-РїСЂРёР»РѕР¶РµРЅРёРµ РґР»СЏ РїСЂРѕРІРµСЂРєРё CI-РєРѕРЅРІРµР№РµСЂР°."""
+"""HTTP-РїСЂРёР»РѕР¶РµРЅРёРµ РґР»СЏ РїСЂРѕРІРµСЂРєРё CI-РєРѕРЅРІРµР№РµСЂР°."""
 
 from flask import Flask, jsonify
 
@@ -17,7 +17,7 @@ def create_app():
         """Р’РѕР·РІСЂР°С‰Р°РµС‚ СЃРІРµРґРµРЅРёСЏ Рѕ СЃР»СѓР¶Р±Рµ."""
         return jsonify(
             service="devops-ci-app",
-            version="1.1.0-Voykin",
+            version="1.1.0-" + "Voykin",
             status="running",
         )
 
@@ -25,4 +25,3 @@ def create_app():
 
 
 app = create_app()
-
